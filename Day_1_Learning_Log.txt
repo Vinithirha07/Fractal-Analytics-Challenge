@@ -1,0 +1,30 @@
+# Fractal Analytics Challenge
+## Week 1 – Day 1 Learning Log
+
+**Task:** Baseline Assessment in Python, Logic, and Data Literacy
+
+**Date:** 28 December 2026
+
+### Objective
+To assess my current understanding of Python programming, logical thinking, and data literacy before starting the Fractal Analytics challenge.
+
+### Activities
+- Prepared the workspace for Week 1.
+- Started the baseline assessment preparation.
+- Will document my learning and practical exercises.
+
+### Learning Outcomes
+To be updated after completing the Day 1 activities.
+
+### Evidence
+Screenshots and exercise results will be added here.
+
+### Learning Outcomes
+- Verified that Python 3.14.6 is installed and working.
+- Executed a Python program successfully.
+- Practised variables, strings, arithmetic operations, and the print() function.
+- Learned how to execute a Python file through Command Prompt.
+
+### Evidence
+- Day1_Python_Execution.png
+- day1_baseline.py
